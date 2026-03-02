@@ -1,0 +1,33 @@
+html
+{
+    background-color: navy;
+}
+body
+{
+    background-color: white;
+    margin: 50px;
+}
+header, p, span, div
+{
+    text-align: center;
+}
+div
+{
+    border: thick outset navy;
+}
+span
+{
+    font-size: 17px;
+}
+p
+{
+    font-size: 17px;
+}
+p, span, div
+{
+    font-family: sans-serif;
+}
+h1, h2, h3
+{
+    font-family: "Times New Roman", Georgia, Garamond;
+}
